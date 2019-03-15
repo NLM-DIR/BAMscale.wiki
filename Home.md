@@ -5,7 +5,7 @@ Welcome to the BAMscale wiki!
 </p>
 
 ## Manual For Use
-1. [Brief Usage](https://github.com/pongorlorinc/BAMscale/wiki/Brief-usage-examples)
+1. [Brief Usage](https://github.com/ncbi/BAMscale/wiki/Brief-Examples)
 2. [Installation](https://github.com/pongorlorinc/BAMscale/wiki/Installation)
 3. [Benchmarks](https://github.com/pongorlorinc/BAMscale/wiki/Benchmarking)
 4. [Quantifying Peaks with "cov"](https://github.com/pongorlorinc/BAMscale/wiki/Peak-quantifying)

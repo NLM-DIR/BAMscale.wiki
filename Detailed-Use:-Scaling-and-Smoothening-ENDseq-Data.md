@@ -37,7 +37,7 @@ The upper two (blue) tacks are from the paper, as well as the third OK-seq track
 
 <p align="center">
 <br>
-<img src="https://github.com/pongorlorinc/BAMscale/blob/master/doc/images/Detailed_usage_ENDseq.png"  width="600" height="250" />
+<img src="https://github.com/ncbi/BAMscale/blob/master/doc/images/Detailed_usage_ENDseq.png"  width="600" height="250" />
 <br>
 <br>
 </p>

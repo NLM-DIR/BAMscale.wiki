@@ -8,7 +8,7 @@ In this tutorial, we will process Replication timing data from data from:
 
 "**Dual Roles of Poly(dA:dT) Tracts in Replication Initiation and Fork Collapse**"
 
-The article can be found [here](https://www.ncbi.nlm.nih.gov/pubmed/30078706), this is the [GEO](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE116321) profile with the data.
+The article can be found [here](https://www.ncbi.nlm.nih.gov/pubmed/30078706), and this is the [GEO](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE116321) profile with attached data.
 
 The complete analysis steps can be found [below](https://github.com/pongorlorinc/BAMscale/wiki/Detailed-Use%3A-Replication-Timing-log2-Coverage-Ratio-from-Two-BAM-Files/#preparing-input-data-for-bamscale)
 

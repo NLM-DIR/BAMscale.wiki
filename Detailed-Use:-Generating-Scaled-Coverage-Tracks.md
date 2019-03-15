@@ -24,7 +24,7 @@ As a comparison, we processed data from:
 <br>
 <br>
 
-A detailed walkthrough of the processing can be seen [below](https://github.com/pongorlorinc/BAMscale/wiki/Detailed-usage%3A-Generating-scaled-coverage-tracks/_edit#preparing-input-data-for-bamscale)!
+A detailed walkthrough of the processing can be seen [below](https://github.com/ncbi/BAMscale/wiki/Detailed-Use:-Generating-Scaled-Coverage-Tracks#preparing-input-data-for-bamscale)!
 
 <br>
 <br>

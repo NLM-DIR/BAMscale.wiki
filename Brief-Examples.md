@@ -2,7 +2,7 @@
 ## Quantifying peak scores
 
 BAMscale can quantify peaks in BED format from one or multiple BAM files. The output files are raw read counts, as well as FPKM, library-size and TPM [normalized](https://github.com/ncbi/BAMscale/wiki/Peak-Quantifying#normalization-of-read-counts) peak-scores (one file for each).
-A tutorial can be found [here](https://github.com/ncbi/BAMscale/wiki/Peak-Quantifying#normalization-of-read-counts).
+A tutorial can be found [here](https://github.com/ncbi/BAMscale/wiki/Peak-Quantifying).
 
 
 For more detail, go [here](https://github.com/pongorlorinc/BAMscale/wiki/Peak-quantifying).

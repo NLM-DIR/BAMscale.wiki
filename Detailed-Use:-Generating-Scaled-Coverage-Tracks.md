@@ -37,7 +37,7 @@ In this example we can see a strong focal increase in the TOP1 gene promoter ind
 
 <p align="center">
 <br>
-<img src="https://github.com/pongorlorinc/BAMscale/blob/master/doc/images/Detailed_usage_ATAC_exampleTOP1.png"  width="600" height="200" />
+<img src="https://github.com/ncbi/BAMscale/blob/master/doc/images/Detailed_usage_ATAC_exampleTOP1.png"  width="600" height="200" />
 <br>
 <br>
 </p>

@@ -25,7 +25,7 @@ For input data, we use ATAC-seq from:
 
 <br>
 
-A detailed walkthrough of the processing can be seen [below](https://github.com/pongorlorinc/BAMscale/wiki/Detailed-usage%3A-Quantifying-peak-coverages-from-multiple-BAM-files/_edit#preparing-input-data-for-bamscale)!
+A detailed walkthrough of the processing can be seen [below](https://github.com/ncbi/BAMscale/wiki/Detailed-Use:-Quantifying-Peak-Coverages-from-Multiple-BAM-Files#preparing-input-data-for-bamscale)!
 
 <br>
 

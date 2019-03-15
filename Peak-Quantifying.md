@@ -93,7 +93,7 @@ Filtering based on mapping quality (eg. 10):
 **An example of a raw read count file (table)**
 
 <p align="center">
-<img src="https://github.com/ncbi/BAMscale/tree/master/doc/images/Read_count_matrix_example.png"  width="500" height="180" />
+<img src="https://github.com/ncbi/BAMscale/blob/master/doc/images/Read_count_matrix_example.png"  width="500" height="180" />
 </p>
 
 
@@ -107,7 +107,7 @@ A standard normalization method. Read counts are divided by the length of peaks 
 <br>
 <br>
 
-<img src="https://github.com/ncbi/BAMscale/tree/master/doc/images/FPKM_formula.png"  width="300" height="80" />
+<img src="https://github.com/ncbi/BAMscale/blob/master/doc/images/FPKM_formula.png"  width="300" height="80" />
 
 <br>
 <br>
@@ -122,7 +122,7 @@ This is a simpler method that normalizes to the library of the smallest sample, 
 <br>
 <br>
 
-<img src="https://github.com/ncbi/BAMscale/tree/master/doc/images/Libsize_formula.png"  width="300" height="60" />
+<img src="https://github.com/ncbi/BAMscale/blob/master/doc/images/Libsize_formula.png"  width="300" height="60" />
 
 <br>
 <br> 
@@ -135,7 +135,7 @@ A very similar method to FPKM. First, the reads/kilo (RPK) is summed of for ever
 <br>
 <br> 
 
-<img src="https://github.com/ncbi/BAMscale/tree/master/doc/images/TPM_formula.png"  width="300" height="100" />
+<img src="https://github.com/ncbi/BAMscale/blob/master/doc/images/TPM_formula.png"  width="300" height="100" />
 
 <br>
 <br> 

@@ -58,8 +58,8 @@ The generated matrices with scaled peak scores can be used to plot with preferre
 As we can see from the dotplots (heatmap), there are some ATAC sites that open from treatment.
 
 <p align="center">
-<img src="https://github.com/pongorlorinc/BAMscale/blob/master/doc/images/Detailed_usage_peakQuant_CEM_2h_vs_0h.png" width="250" height="200" />
-<img src="https://github.com/pongorlorinc/BAMscale/blob/master/doc/images/Detailed_usage_peakQuant_CEM_4h_vs_0h.png"  width="250" height="200" />
+<img src="https://github.com/ncbi/BAMscale/blob/master/doc/images/Detailed_usage_peakQuant_CEM_2h_vs_0h.png" width="250" height="200" />
+<img src="https://github.com/ncbi/BAMscale/blob/master/doc/images/Detailed_usage_peakQuant_CEM_4h_vs_0h.png"  width="250" height="200" />
 </p>
 
 <br>
@@ -72,8 +72,8 @@ In case of the SLFN11 negative cells, ATAC-sites do not change from treatment
 As we can see from the dotplots (heatmap), a big portion of peaks does not change, but there are some ATAC sites that open from treatment.
 
 <p align="center">
-<img src="https://github.com/pongorlorinc/BAMscale/blob/master/doc/images/Detailed_usage_peakQuant_CB45_2h_vs_0h.png" width="250" height="200" />
-<img src="https://github.com/pongorlorinc/BAMscale/blob/master/doc/images/Detailed_usage_peakQuant_CB45_4h_vs_0h.png"  width="250" height="200" />
+<img src="https://github.com/ncbi/BAMscale/blob/master/doc/images/Detailed_usage_peakQuant_CB45_2h_vs_0h.png" width="250" height="200" />
+<img src="https://github.com/ncbi/BAMscale/blob/master/doc/images/Detailed_usage_peakQuant_CB45_4h_vs_0h.png"  width="250" height="200" />
 </p>
 
 ## Preparing input data for BAMscale

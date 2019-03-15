@@ -1,5 +1,5 @@
 BAMscale can quantify peaks in BED format from one or multiple BAM files. The output files are raw read counts, as well as FPKM, library and TPM [normalized](https://github.com/ncbi/BAMscale/wiki/Peak-Quantifying#normalization-of-read-counts) peak-scores (one file for each).
-A tutorial can be found [here](https://github.com/pongorlorinc/BAMscale/wiki/Detailed-usage:-Quantifying-peak-coverages-from-multiple-BAM-files).
+A tutorial can be found [here](https://github.com/ncbi/BAMscale/wiki/Detailed-Use:-Quantifying-Peak-Coverages-from-Multiple-BAM-Files).
 
 **Basic Command (example)**
 

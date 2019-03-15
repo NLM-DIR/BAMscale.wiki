@@ -6,7 +6,7 @@ The BAMscale "scale" program can generate a scaled coverage track directly from 
 
  This command will generate one file in [BigWig](https://genome.ucsc.edu/goldenpath/help/bigWig.html) format.
 
-Specifying "-t 4" tells BAMscale, to use 4 processing threads, instead of the default 1. Each chromosome is processed by one thread, so in this example, 4 chromosomes are processed in parallel. Note: increasing no. of threads over 4 might not increase performance substantially ([benchmarks](https://github.com/pongorlorinc/BAMscale/wiki/Benchmarking)).
+Specifying "-t 4" tells BAMscale, to use 4 processing threads, instead of the default 1. Each chromosome is processed by one thread, so in this example, 4 chromosomes are processed in parallel. Note: increasing no. of threads over 4 might not increase performance substantially ([benchmarks](https://github.com/ncbi/BAMscale/wiki/Benchmarking)).
 
 The output of the two command is a BigWig file. BAMscale "scale" function appends the ".bw" suffix to the end of the input file. For a BAM file named "**sample.bam**" the output will be:
 

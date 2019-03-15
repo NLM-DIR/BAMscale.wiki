@@ -141,4 +141,4 @@ A very similar method to FPKM. First, the reads/kilo (RPK) is summed of for ever
 <br> 
 </p>
 
-This normalization (in our opinion) generates more reliable results with DE Seq2. A Detailed explanation can be found [here](https://www.rna-seqblog.com/rpkm-fpkm-and-tpm-clearly-explained/) and a helpful [video](https://www.youtube.com/watch?v=TTUrtCY2k-w)
+This normalization (in our opinion) generates more reliable results with [DE Seq2](https://bioconductor.org/packages/release/bioc/html/DESeq2.html). A Detailed explanation can be found [here](https://www.rna-seqblog.com/rpkm-fpkm-and-tpm-clearly-explained/) and a helpful [video](https://www.youtube.com/watch?v=TTUrtCY2k-w)

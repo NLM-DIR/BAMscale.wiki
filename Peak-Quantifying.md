@@ -7,7 +7,7 @@ A tutorial can be found [here](https://github.com/ncbi/BAMscale/wiki/Detailed-Us
 
 Topics on this page:
 
-1) [Command Line Options](https://github.com/pongorlorinc/BAMscale/wiki/Peak-quantifying/_edit#command-line-options)
+1) [Command Line Options](https://github.com/ncbi/BAMscale/wiki/Peak-Quantifying#command-line-options)
 
 2) [Output Examples](https://github.com/pongorlorinc/BAMscale/wiki/Peak-quantifying#output-examples)
 

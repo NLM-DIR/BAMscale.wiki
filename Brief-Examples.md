@@ -26,7 +26,7 @@ This will output four tables with the quantified peaks:
 
 BAMscale can scale one (or more) BAM files to generate coverage tracks that are ready for visualization. This step generally takes ~3-5 minutes for standard ATAC-seq/ChIP-seq data, and ~20 minutes for genome sequencing data (100Gb in total size) using 4 threads.
 
-A tutorial can be found [here](https://github.com/pongorlorinc/BAMscale/wiki/Scaling-BAM-files-from-DNA-seq-data).
+A tutorial can be found [here](https://github.com/ncbi/BAMscale/wiki/Scaling-BAM-Files-from-DNAseq-Data).
 
 There is one main parameter here: BAM file(s).
 

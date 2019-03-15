@@ -11,7 +11,7 @@ Topics on this page:
 
 2) [Output Examples](https://github.com/ncbi/BAMscale/wiki/Peak-Quantifying#output-examples)
 
-3) [Normalizations](https://github.com/pongorlorinc/BAMscale/wiki/Peak-quantifying/_edit#normalization-of-read-counts)
+3) [Normalization of Read Counts](https://github.com/ncbi/BAMscale/wiki/Peak-Quantifying#normalization-of-read-counts)
 
 
 ## Command Line Options

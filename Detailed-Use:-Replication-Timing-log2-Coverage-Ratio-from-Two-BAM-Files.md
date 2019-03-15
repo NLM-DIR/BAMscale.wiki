@@ -46,7 +46,7 @@ The upper track is the replication timing (log2) coverage track. The middle two 
 **Chromosome 1 (full)**
 <p align="center">
 <br>
-<img src="https://github.com/pongorlorinc/BAMscale/blob/master/doc/images/Detailed_usage_RepTime_full.png"  width="600" height="200" />
+<img src="https://github.com/ncbi/BAMscale/blob/master/doc/images/Detailed_usage_RepTime_full.png"  width="600" height="200" />
 <br>
 <br>
 </p>
@@ -56,7 +56,7 @@ The upper track is the replication timing (log2) coverage track. The while the (
 **Chromosome 1 (region from publication)**
 <p align="center">
 <br>
-<img src="https://github.com/pongorlorinc/BAMscale/blob/master/doc/images/Detailed_usage_RepTime_closer.png"  width="600" height="200" />
+<img src="https://github.com/ncbi/BAMscale/blob/master/doc/images/Detailed_usage_RepTime_closer.png"  width="600" height="200" />
 <br>
 <br>
 </p>

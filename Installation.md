@@ -31,7 +31,9 @@ A bin folder will be created with the BAMscale executable.
 
 ## Detailed installation for Linux-based OS
 
-If samtools ([htslib](https://github.com/samtools/htslib)) is not installed on the system, clone it from github and install it. This part is based on the htslib manual!
+If samtools ([htslib](https://github.com/samtools/htslib)) is not installed on the system, clone it from github and install it. 
+
+**This part is based on the htslib manual!**
 
     git clone https://github.com/samtools/htslib.git
     cd htslib/
@@ -39,6 +41,9 @@ If samtools ([htslib](https://github.com/samtools/htslib)) is not installed on t
     autoconf       # ...and configure script (or use autoreconf to do both)
     ./configure    # Optional but recommended, for choosing extra functionality
     make
+
+Once htslib is compiled, export path infos:
+
     export HTSLIB_DIR=`pwd`
     export CPPFLAGS="-I${HTSLIB_DIR}"
     export LDFLAGS="-L${HTSLIB_DIR} -Wl,-rpath,${HTSLIB_DIR}"

@@ -74,6 +74,36 @@ and go to the BAMscale folder to compile the program:
 
 The bin folder will be created with the BAMscale executable.
 
+
+## Detailed installation for MAC OS with Conda
+
+Follow the instructions to install Conda from: https://docs.anaconda.com/anaconda/install/mac-os/
+
+After that, you should add bioconda channels:
+
+    conda config --add channels defaults
+    conda config --add channels bioconda
+    conda config --add channels conda-forge
+
+### Installing libbigwig
+
+   conda install libbigwig
+
+### Installing htslib
+
+   conda install htslib
+
+### Set Conda path 
+
+   export CONDA_DIR="/your-conda/path"
+   export CPPFLAGS="-I $CONDA_DIR/include"
+   export LDFLAGS="-L $CONDA_DIR/lib -Wl,-rpath,$CONDA_DIR/lib"
+
+### BAMscale compilation
+
+   make clean
+   make
+
 ## Detailed installation for MAC OS
 
 For this installation, a requirement is to have [brew](https://brew.sh/) installed.
@@ -101,3 +131,5 @@ and go to the BAMscale folder to compile the program:
     make
 
 The bin folder will be created with the BAMscale executable.
+
+

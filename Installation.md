@@ -60,6 +60,35 @@ Compile it and set the environment variables for BAMscale
     export LIBBIGWIG_DIR=`pwd`
     export CPPFLAGS="-I$LIBBIGWIG_DIR $CPPFLAGS"
     export LDFLAGS="-L $LIBBIGWIG_DIR -Wl,-rpath,$LIBBIGWIG_DIR $LDFLAGS"
+    export DYLD_LIBRARY_PATH=$LIBBIGWIG_DIR
+    cd ..
+
+Finally, we clone BAMscale:
+
+    git clone https://github.com/ncbi/BAMscale.git
+
+and go to the BAMscale folder to compile the program:
+
+    cd BAMscale/
+    make
+
+The bin folder will be created with the BAMscale executable.
+
+## Detailed installation for MAC OS
+
+For this installation, a requirement is to have [brew](https://brew.sh/) installed.
+
+    brew install samtools
+
+Next we install the libBigWig:
+
+    git clone https://github.com/dpryan79/libBigWig.git
+    make
+    make install
+    export LIBBIGWIG_DIR=`pwd`
+    export CPPFLAGS="-I$LIBBIGWIG_DIR $CPPFLAGS"
+    export LDFLAGS="-L $LIBBIGWIG_DIR -Wl,-rpath,$LIBBIGWIG_DIR $LDFLAGS"
+    export DYLD_LIBRARY_PATH=$LIBBIGWIG_DIR
     cd ..
 
 Finally, we clone BAMscale:

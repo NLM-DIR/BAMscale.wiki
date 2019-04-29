@@ -121,9 +121,9 @@ At this step, remember to change the path to the CONDA_DIR variable from "/your-
     make clean
     make
 
-## Detailed installation for MAC OS
+## Detailed installation for MAC OS with Homebrew
 
-For this installation, a requirement is to have [brew](https://brew.sh/) installed.
+For this installation, a requirement is to have [Homebrew](https://brew.sh/) installed.
 
     brew install samtools
 

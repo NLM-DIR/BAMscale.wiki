@@ -22,7 +22,15 @@ The complete analysis steps can be found [below](https://github.com/ncbi/BAMscal
 
 If we have the two BAM files, we can simply generate the log2 coverage tracks by running:
 
-**Important:** The second BAM file will be divided by the first BAM!!!
+    ./BAMscale scale --bam Repli_seq_rB_0h_NT_rep1.sorted.dedup.bam \
+        --bam Repli_seq_aB_48h_NT_rep1.sorted.dedup.bam \
+        -t 8 \
+        --operation reptime
+
+The "--operation reptime" tells BAMscale to set the binsize to 100bp, and smoothening to 500bp, followed by the log2 coverage ratio calculation of the two BAM files.
+
+
+The command above is equivalent to this command:
 
     ./BAMscale scale --bam Repli_seq_rB_0h_NT_rep1.sorted.dedup.bam \
         --bam Repli_seq_aB_48h_NT_rep1.sorted.dedup.bam \
@@ -31,6 +39,7 @@ If we have the two BAM files, we can simply generate the log2 coverage tracks by
         --binsize 100 \
         --smoothen 500
 
+**Important:** The second BAM file will be divided by the first BAM!!!
 
 The command will output three BigWig files:
 

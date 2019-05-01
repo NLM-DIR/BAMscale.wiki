@@ -18,6 +18,40 @@ We will reproduce the results shown in the first figure of the paper, comparing 
 
 **Treated Sample** [END_seq_aB_28h_HU_28h_10mM_rep1](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM3227944)
 
+## Creating stranded coverage tracks
+
+In this section, we will generate stranded coverage tracks for the END-seq data. There are two main approaches, where the main difference is whether the reverse strand scores should be negative or not.
+
+### Creating standard stranded coverage tracks 
+
+In this case we can use the "--operation endseq", that will output two scaled coverage tracks for the froward and reverse oriented reads.
+
+    ./BAMscale scale -t 4 --operation endseq --bam END_seq_aB_28h_NT_rep1.sorted.dedup.bam
+
+### Creating stranded coverage tracks where the reverse strand is negated
+
+This is helpful in case you would like to overlay the tracks using a visualization tool (such as IGV). 
+
+    ./BAMscale scale -t 4 --operation endseqr --bam END_seq_aB_28h_NT_rep1.sorted.dedup.bam
+
+
+### Visualization of the stranded data
+
+In the visualization there are three tracks. The top track is the coverage track from reads aligning to the forward strand. The middle track is the coverage track for the reads aligning to the negative strand. These two tracks were generated with the **"--operation endseq"** option.
+
+
+The third track is an overlay of the two tracks generated with the **"--operation endseqr"** option, where the negative strand scores were negated. The two tracks were then overlayed by IGV (by selecting the two tracks -> right click -> overlay tracks).
+
+<p align="center">
+<br>
+<img src="https://github.com/ncbi/BAMscale/blob/master/doc/images/ENDseq_stranded.png"  width="600" height="250" />
+<br>
+<br>
+</p>
+
+
+## Creating unstranded coverage tracks
+
 If we have the two BAM files, we can simply generate the coverage tracks by running:
 
     ./BAMscale scale --bam END_seq_aB_28h_NT_rep1.sorted.dedup.bam -t 4

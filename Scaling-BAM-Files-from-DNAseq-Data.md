@@ -34,14 +34,28 @@ The full set of available parameters:
     				  3) genome: scale samples to 1x genome coverage (only possible with 'base' normalization type)
 
 
-    	--operation|-r <str>	Operation to perform when scaling samples. Default: scaled
-    				Options are: 
-    				  1) scaled: output scaled tracks.
-    				  2) unscaled: do not scale files in any way.
-    				  2) log2: log2 transform against first BAM file.
-    				  3) ratio: coverage ratio against first BAM file.
-    				  4) subtract: subtract coverage against first BAM file.
-    				  5) rfd: OK-seq RFD calculation
+    	--operation|-r <str>    Operation to perform when scaling samples. Default: scaled
+                                Options are: 
+                                  1) scaled: output scaled tracks.
+                                  2) unscaled: do not scale files in any way.
+                                  2) log2: log2 transform against first BAM file.
+                                  3) ratio: coverage ratio against first BAM file.
+                                  4) subtract: subtract coverage against first BAM file.
+                                  5) rfd: OK-seq RFD calculation
+                                  6) endseq: strand-specific coverages
+                                  6) endseqr: strand-specific coverages (reverse strand score is negative)
+                                  7) reptime: replication timing mode for two BAM files (binsize: 100bp, smoothen: 500 bins)
+
+                                Short description of settings:
+                                endseq: generates scaled coverage tracks of positive/negative strands,
+                                        and the log2 ratios
+
+                                endseqr: generates scaled coverage tracks of positive/negative strands,
+                                        the negative strand coverage will be negative, and the log2 ratios are calculated
+
+                                reptime: generates scaled coverage tracks and log2 ratios of two BAM files,
+                                        setting the binsize to 100bp and smoothening smoothen to 500 bins
+
 
     	--binsize|-z <int>	Size of bins for output bigWig/bedgraph generation (default: 5)
 

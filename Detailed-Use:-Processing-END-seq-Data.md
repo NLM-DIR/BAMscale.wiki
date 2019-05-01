@@ -10,7 +10,7 @@ In this tutorial, we will process END-seq data from:
 
 The article can be found [here](https://www.ncbi.nlm.nih.gov/pubmed/30078706) along with the [GEO](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE116321) profile and attached data.
 
-The complete analysis steps can be found [below](https://github.com/ncbi/BAMscale/wiki/Detailed-Use:-Scaling-and-Smoothening-ENDseq-Data#preparing-input-data-for-bamscale).
+The complete analysis steps can be found [below](https://github.com/ncbi/BAMscale/wiki/Detailed-Use:-Processing-END-seq-Data#preparing-input-data-for-bamscale).
 
 <br>
 

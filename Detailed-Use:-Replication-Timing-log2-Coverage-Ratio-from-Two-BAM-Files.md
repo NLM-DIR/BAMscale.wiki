@@ -4,6 +4,8 @@ In our analyses, we generally use three main parameters: 1) bin size set to 100b
 
 <br>
 
+## Input data
+
 In this tutorial, we will process Replication timing data from data from:
 
 "**Dual Roles of Poly(dA:dT) Tracts in Replication Initiation and Fork Collapse**"

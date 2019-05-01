@@ -1,4 +1,6 @@
-__END-seq__ can be used to identify double-strand breaks at a base pair resolution. Using BAMscale, we can process multiple BAM files from a set of END-seq expresiments, to output scaled coverage tracks for comparison with a genome browser (such as IGV os UCSC genome browser).
+__END-seq__ can be used to identify double-strand breaks at a base pair resolution. Using BAMscale, we can process multiple BAM files from a set of END-seq experiments, to output scaled coverage tracks for comparison with a genome browser (such as IGV os UCSC genome browser). Additionally we can create **strand-specific** coverage tracks by using the **"--operation endseq"** setting, or **"--operation endseqr"** which negates the reverse strand scores (this is useful if the two tracks are overlayed in the genome browser)
+
+## Input data
 
 In this tutorial, we will process END-seq data from:
 

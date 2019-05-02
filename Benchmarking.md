@@ -24,7 +24,7 @@ Since BAMscale has multi-thread capabilities, we quantified peaks using 1, 4, an
 Correlation of raw read counts between BEDTools and BAMscale was above 0.999 in all cases.
 
 <p align="center">
-<img src="https://github.com/ncbi/BAMscale/blob/master/doc/images/ATAC-seq_peak_validation.png"  width="600" height="400" />
+<img src="https://github.com/ncbi/BAMscale/blob/master/doc/images/ATAC-seq_peak_validation.png"  width="650" height="500" />
 </p>
 
 ## Performance and validation of scaled coverage track generation
@@ -34,7 +34,7 @@ Next we compared performance of coverage track generation to IGVTools and Deepto
 BAMscale using a single thread outperforms [IGVtools](https://software.broadinstitute.org/software/igv/igvtools), and outperforms deeptools (using 4 threads) by ~7-fold using a single thread. We see some performance increase by adding additional threads to BAMscale, but >4 threads is not suggested.
 
 <p align="center">
-<img src="https://github.com/ncbi/BAMscale/blob/master/doc/images/ATAC-seq_coverage_benchmark.png"  width="500" height="400" />
+<img src="https://github.com/ncbi/BAMscale/blob/master/doc/images/ATAC-seq_coverage_benchmark.png"  width="350" height="400" />
 </p>
 
 ### Comparison

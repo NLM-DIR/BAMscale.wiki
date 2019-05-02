@@ -24,12 +24,7 @@ Since BAMscale has multi-thread capabilities, we quantified peaks using 1, 4, an
 Correlation of raw read counts between BEDTools and BAMscale was above 0.999 in all cases.
 
 <p align="center">
-<img src="https://github.com/ncbi/BAMscale/blob/master/doc/images/ATAC-seq_peak_validation_CEM0h.png"  width="200" height="200" />
-<img src="https://github.com/ncbi/BAMscale/blob/master/doc/images/ATAC-seq_peak_validation_CEM2h.png"  width="200" height="200" />
-<img src="https://github.com/ncbi/BAMscale/blob/master/doc/images/ATAC-seq_peak_validation_CEM4h.png"  width="200" height="200" />
-<img src="https://github.com/ncbi/BAMscale/blob/master/doc/images/ATAC-seq_peak_validation_CB450h.png"  width="200" height="200" />
-<img src="https://github.com/ncbi/BAMscale/blob/master/doc/images/ATAC-seq_peak_validation_CB452h.png"  width="200" height="200" />
-<img src="https://github.com/ncbi/BAMscale/blob/master/doc/images/ATAC-seq_peak_validation_CB454h.png"  width="200" height="200" />
+<img src="https://github.com/ncbi/BAMscale/blob/master/doc/images/ATAC-seq_peak_quant_benchmark.png"  width="200" height="200" />
 </p>
 
 ## Performance and validation of scaled coverage track generation

@@ -7,7 +7,7 @@
 * [Brief examples](https://github.com/ncbi/BAMscale/wiki/Brief-Examples)
     * [Quantifying peaks](https://github.com/ncbi/BAMscale/wiki/Peak-Quantifying)
     * [Creating bigWig(s)](https://github.com/ncbi/BAMscale/wiki/Scaling-BAM-Files-from-DNAseq-Data)
-* [Detailed Manuals](https://github.com/ncbi/BAMscale/wiki/Manuals)
+* [Detailed Manuals](https://github.com/ncbi/BAMscale/wiki)
     * [Quantifying peaks](https://github.com/ncbi/BAMscale/wiki/Detailed-Use:-Quantifying-Peak-Coverages-from-Multiple-BAM-Files)
     * [Scaled coverage tracks](https://github.com/ncbi/BAMscale/wiki/Detailed-Use:-Generating-Scaled-Coverage-Tracks)
     * [Log2 ratio and replication timing](https://github.com/ncbi/BAMscale/wiki/Detailed-Use:-Replication-Timing-log2-Coverage-Ratio-from-Two-BAM-Files)

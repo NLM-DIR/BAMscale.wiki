@@ -98,4 +98,4 @@ Here is a visualization of the output bigwig file and replication timing segment
 <img src="https://github.com/ncbi/BAMscale/blob/master/doc/images/OKseq_switch_example2.png"  width="800" height="250" />
 </p>
 
-Since the approach of the script is simple, you can see in the example that not all regions are identified correctly (left side). This can be fixed, such as by increasing the bin size, and adjusting the bin score thresholds.
+Since the approach of the script is simple, you can see in the example that not all regions are identified correctly (left side). This can be fixed by increasing the bin size and adjusting the bin score thresholds.

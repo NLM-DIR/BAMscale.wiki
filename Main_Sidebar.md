@@ -14,3 +14,5 @@
     * [OK-seq RFD track](https://github.com/ncbi/BAMscale/wiki/Detailed-Use:-OKseq-RFD-(Replication-Fork-Directionality)-Track-Generation)
     * [Track signal smoothening](https://github.com/ncbi/BAMscale/wiki/Detailed-Use:-Smooth-Coverage-Tracks)
     * [RNA-seq mode](https://github.com/ncbi/BAMscale/wiki/Detailed-usage:-RNA-seq-coverage-tracks)
+* Visualization scripts
+    * [Replication timing to BED](https://github.com/ncbi/BAMscale/wiki/Replication-timing-BED-segments-from-bigwig)

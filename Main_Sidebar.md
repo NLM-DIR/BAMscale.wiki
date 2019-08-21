@@ -16,3 +16,4 @@
     * [RNA-seq mode](https://github.com/ncbi/BAMscale/wiki/Detailed-usage:-RNA-seq-coverage-tracks)
 * Visualization scripts
     * [Replication timing to BED](https://github.com/ncbi/BAMscale/wiki/Replication-timing-BED-segments-from-bigwig)
+    * [Finding OK-seq RFD switched](https://github.com/ncbi/BAMscale/wiki/Finding-OK-seq-strand-switched-from-the-RFD-track)

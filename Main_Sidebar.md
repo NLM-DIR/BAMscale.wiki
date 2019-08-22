@@ -13,6 +13,7 @@
     * [Scaled coverage tracks](https://github.com/ncbi/BAMscale/wiki/Detailed-Use:-Generating-Scaled-Coverage-Tracks)
     * [Log2 ratio and replication timing](https://github.com/ncbi/BAMscale/wiki/Detailed-Use:-Replication-Timing-log2-Coverage-Ratio-from-Two-BAM-Files)
     * [OK-seq RFD track](https://github.com/ncbi/BAMscale/wiki/Detailed-Use:-OKseq-RFD-(Replication-Fork-Directionality)-Track-Generation)
+    * [END-seq coverages](https://github.com/ncbi/BAMscale/wiki/Detailed-Use:-Processing-END-seq-Data)
     * [Track signal smoothening](https://github.com/ncbi/BAMscale/wiki/Detailed-Use:-Smooth-Coverage-Tracks)
     * [RNA-seq mode](https://github.com/ncbi/BAMscale/wiki/Detailed-usage:-RNA-seq-coverage-tracks)
 * Visualization scripts

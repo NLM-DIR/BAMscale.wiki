@@ -1,3 +1,4 @@
+* [Min page](https://github.com/ncbi/BAMscale)
 * [Home](https://github.com/ncbi/BAMscale/wiki)
 * [Installation](https://github.com/ncbi/BAMscale/wiki/Installation)
     * [Linux](https://github.com/ncbi/BAMscale/wiki/Installation#detailed-installation-for-linux-based-os)

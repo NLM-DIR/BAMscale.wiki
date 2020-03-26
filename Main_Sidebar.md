@@ -17,5 +17,6 @@
     * [Track signal smoothening](https://github.com/ncbi/BAMscale/wiki/Detailed-Use:-Smooth-Coverage-Tracks)
     * [RNA-seq mode](https://github.com/ncbi/BAMscale/wiki/Detailed-usage:-RNA-seq-coverage-tracks)
 * Visualization scripts
+    * [Pairwise plotting of quantified peaks](https://github.com/ncbi/BAMscale/wiki/Pairwise-comparison-of-peaks-%5Binteractive-plotting-using-R%5D)
     * [Replication timing to BED](https://github.com/ncbi/BAMscale/wiki/Replication-timing-BED-segments-from-bigwig)
     * [Finding OK-seq RFD switched](https://github.com/ncbi/BAMscale/wiki/Finding-OK-seq-strand-switched-from-the-RFD-track)

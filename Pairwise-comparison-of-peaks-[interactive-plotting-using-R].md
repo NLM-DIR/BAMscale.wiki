@@ -58,7 +58,7 @@ Once you loaded a normalized file, there are three things that can be changed. T
 
 
 <p align="center">
-<img src="https://github.com/ncbi/BAMscale/blob/master/doc/images/XY_explanation"  width="1000" height="220" />
+<img src="https://github.com/ncbi/BAMscale/blob/master/doc/images/XY_explanation.png"  width="1000" height="220" />
 </p>
 
 
@@ -67,5 +67,5 @@ Once you loaded a normalized file, there are three things that can be changed. T
 Finally, we can select for the X-axis the CEM untreated (CEM_CPT0H.sorted.dedup.bam) and for the Y-axis the 4h treated CEM cell line data (CEM_CPT4H.sorted.dedup.bam). This should result in the following figure:
 
 <p align="center">
-<img src="https://github.com/ncbi/BAMscale/blob/master/doc/images/XY_example"  width="1000" height="220" />
+<img src="https://github.com/ncbi/BAMscale/blob/master/doc/images/XY_example.png"  width="1000" height="220" />
 </p>

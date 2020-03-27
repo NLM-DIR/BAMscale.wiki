@@ -52,7 +52,7 @@ There are two main ways.
 One way is to double click on the executable (MAC or linux-based operating systems). This should start a web browser with the running app. 
 
 <p align="center">
-<img src="https://github.com/ncbi/BAMscale/blob/master/doc/images/XY_exec.png"  width="500" height="120" />
+<img src="https://github.com/ncbi/BAMscale/blob/master/doc/images/XY_exec.png"  width="300" height="120" />
 </p>
 
 If you get an error with access privilege error, try modifying it to be an executable (from the base directory of BAMscale that was cloned from github):
@@ -62,10 +62,15 @@ If you get an error with access privilege error, try modifying it to be an execu
 
 Alternatively, you can open the R script **[PlotXY.R](https://github.com/ncbi/BAMscale/tree/master/R/BAMscale_plot_peak_density/plotXY)** with Rstudio, and run it as an app.
 
+
+<p align="center">
+<img src="https://github.com/ncbi/BAMscale/blob/master/doc/images/XY_rstudio.png"  width="500" height="320" />
+</p>
+
 Once you start the app, you will get an empty web page:
 
 <p align="center">
-<img src="https://github.com/ncbi/BAMscale/blob/master/doc/images/XY_Empty_page.png"  width="1000" height="220" />
+<img src="https://github.com/ncbi/BAMscale/blob/master/doc/images/XY_Empty_page.png"  width="500" height="220" />
 </p>
 
 ## Loading data
@@ -74,7 +79,7 @@ Once you started the tools, you can either select the file browser to navigate t
 
 
 <p align="center">
-<img src="https://github.com/ncbi/BAMscale/blob/master/doc/images/XY_drop_file.png"  width="1000" height="220" />
+<img src="https://github.com/ncbi/BAMscale/blob/master/doc/images/XY_drop_file.png"  width="700" height="220" />
 </p>
 
 ## Visualization
@@ -83,7 +88,7 @@ Once you loaded a normalized file, there are three things that can be changed. T
 
 
 <p align="center">
-<img src="https://github.com/ncbi/BAMscale/blob/master/doc/images/XY_explanation.png"  width="1000" height="220" />
+<img src="https://github.com/ncbi/BAMscale/blob/master/doc/images/XY_explanation.png"  width="500" height="220" />
 </p>
 
 
@@ -92,5 +97,5 @@ Once you loaded a normalized file, there are three things that can be changed. T
 Finally, we can select for the X-axis the CEM untreated (CEM_CPT0H.sorted.dedup.bam) and for the Y-axis the 4h treated CEM cell line data (CEM_CPT4H.sorted.dedup.bam). This should result in the following figure:
 
 <p align="center">
-<img src="https://github.com/ncbi/BAMscale/blob/master/doc/images/XY_example.png"  width="1000" height="400" />
+<img src="https://github.com/ncbi/BAMscale/blob/master/doc/images/XY_example.png"  width="500" height="400" />
 </p>
